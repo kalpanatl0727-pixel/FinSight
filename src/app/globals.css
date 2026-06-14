@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc; /* slate-50 */
+  --foreground: #0f172a; /* slate-900 */
+  
+  --primary: #0f172a; 
+  --primary-foreground: #f8fafc;
+  
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+}
+
+[data-theme='dark'] {
+  --background: #0f172a; /* slate-900 */
+  --foreground: #f8fafc; /* slate-50 */
+  
+  --primary: #f8fafc;
+  --primary-foreground: #0f172a;
+  
+  --card: #1e293b; /* slate-800 */
+  --card-foreground: #f8fafc;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
