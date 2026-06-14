@@ -39,7 +39,7 @@ export default function Dashboard() {
     <div className="p-6 max-w-6xl mx-auto space-y-6">
       <header className="mb-8">
         <h1 className="text-3xl font-bold">Dashboard</h1>
-        <p className="text-slate-500">Welcome back! Here's your financial overview.</p>
+        <p className="text-slate-500">Welcome back! Here&apos;s your financial overview.</p>
       </header>
 
       {/* AI Insight Card */}
